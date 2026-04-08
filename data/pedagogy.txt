@@ -1,0 +1,13 @@
+Bloom's Taxonomy:
+- Remember
+- Understand
+- Apply
+- Analyze
+- Evaluate
+- Create
+
+Good Question Design:
+- Should test higher-order thinking
+- Avoid ambiguity
+- Include real-world context
+- Balance difficulty levels
